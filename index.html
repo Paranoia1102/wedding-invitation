@@ -1,0 +1,1519 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<title>Our Wedding Invitation</title>
+<style>
+:root{--blue:#b9d7e8;--ink:#141820;--paper:#f5f3ef;--muted:#777d83}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#08090d;color:var(--paper);font-family:"Noto Serif KR","Batang",serif}
+button{font:inherit}
+
+
+
+
+to{opacity:.95}}
+
+
+
+
+
+
+
+100%{transform:translateY(-73%)}}
+
+
+
+
+#signature{position:fixed;inset:0;z-index:15;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#253747 0,#101820 48%,#070a0f 100%);opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s;overflow:hidden;padding:24px}
+#signature.show{opacity:1;visibility:visible}
+#signature .light-wash{position:absolute;inset:-12%;z-index:3;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 48%,rgba(255,255,255,.98) 0%,rgba(244,249,255,.88) 28%,rgba(224,239,250,.48) 58%,rgba(255,255,255,0) 78%);transform:scale(.72);filter:blur(18px)}
+#signature.lighting .light-wash{animation:cinemaLightOn 1.15s cubic-bezier(.18,.72,.22,1) forwards}
+#signature.lighting{background:#fff;transition:background 1s ease}
+#signature.lighting .signature-inner{animation:signatureBloom .95s ease forwards}
+#signature.handoff .signature-inner{opacity:0;transition:opacity .28s ease}
+#signature.handoff:before{opacity:0;transition:opacity .28s ease}
+@keyframes cinemaLightOn{0%{opacity:0;transform:scale(.72);filter:blur(22px)}42%{opacity:1;transform:scale(1.12);filter:blur(8px)}72%{opacity:1;transform:scale(1.32);filter:blur(2px)}100%{opacity:.94;transform:scale(1.55);filter:blur(0)}}
+@keyframes signatureBloom{0%{filter:brightness(1)}55%{filter:brightness(2.6)}100%{filter:brightness(1.25)}}
+#signature:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(218,237,255,.13),transparent 58%);animation:flicker .2s infinite alternate}
+.signature-inner{position:relative;width:min(100%,700px);padding:24px 10px;text-align:center}
+.signature-kicker{font:9px Arial,sans-serif;letter-spacing:.27em;color:#b8ccda;margin-bottom:25px}
+ .signature-writing{width:100%;display:flex;flex-direction:column;align-items:center;gap:0;color:#f3eee5}
+.signature-svg{display:block;width:min(100%,650px);height:auto;overflow:visible;filter:drop-shadow(0 1px 7px rgba(115,195,240,.28))}
+.write-stroke{fill:none;stroke:#9edcff;stroke-width:3.1;stroke-linecap:round;stroke-linejoin:round;opacity:0;stroke-dasharray:0;stroke-dashoffset:0}
+.pen-tip{display:none;fill:#fff8df;stroke:#b9d7e8;stroke-width:1.5;opacity:0;filter:drop-shadow(0 0 5px rgba(220,240,255,.9))}
+.pen-tip.active{opacity:1}
+.signature-svg.second{width:min(100%,610px);margin-top:5px}
+.hand-path{fill:none;stroke:#9edcff;stroke-width:5.2;stroke-linecap:round;stroke-linejoin:round;pathLength:1;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.hand-path.thin{stroke-width:3.8}
+@keyframes drawStroke{to{stroke-dashoffset:0}}
+.signature-line{width:0;height:1px;background:linear-gradient(90deg,transparent,#b9d7e8,transparent);margin:18px auto 0}
+#signature.completed .signature-line{animation:lineGrow .9s ease .25s forwards}
+@keyframes lineGrow{to{width:min(62%,340px)}}
+.signature-sub{margin-top:15px;font:8px Arial,sans-serif;letter-spacing:.27em;color:#b9c8d2;opacity:0}
+#signature.completed .signature-sub{animation:subFade .7s ease .4s forwards}
+@keyframes subFade{to{opacity:.85}}
+#enter-invitation{
+  appearance:none; position:relative; z-index:30; display:inline-flex; align-items:center; justify-content:center;
+  min-width:220px; min-height:58px; border:1px solid rgba(255,255,255,.96); border-radius:999px;
+  padding:16px 46px; margin:38px auto 0;
+  background:linear-gradient(135deg,#eaf6fc 0%,#b9d7e8 52%,#9fc3d8 100%);
+  color:#263d4d; font-family:'Noto Serif KR',Georgia,serif; font-size:15px; font-weight:700;
+  letter-spacing:.18em; cursor:pointer; opacity:0; visibility:hidden; pointer-events:none;
+  transform:translateY(12px) scale(.97);
+  transition:opacity .65s ease,transform .65s ease,background .25s ease,box-shadow .25s ease,visibility .65s;
+  box-shadow:0 8px 28px rgba(0,0,0,.28),0 0 0 5px rgba(185,215,232,.13),0 0 34px rgba(158,220,255,.32);
+  text-shadow:0 1px 0 rgba(255,255,255,.45);
+}
+#signature.completed #enter-invitation{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1);animation:entryButtonPulse 2.2s ease-in-out 0.7s infinite;}
+#enter-invitation:hover{background:linear-gradient(135deg,#fff 0%,#d7effb 55%,#b5d9ec 100%);box-shadow:0 10px 32px rgba(0,0,0,.3),0 0 0 7px rgba(185,215,232,.2),0 0 42px rgba(158,220,255,.5);transform:translateY(-2px) scale(1.025)}
+#enter-invitation:active{transform:translateY(1px) scale(.985)}
+#enter-invitation:focus-visible{outline:3px solid #fff;outline-offset:6px}
+#enter-invitation:disabled{cursor:default;opacity:.72;pointer-events:none;animation:none}
+#signature.handoff #enter-invitation{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility .25s}
+@keyframes entryButtonPulse{0%,100%{box-shadow:0 8px 28px rgba(0,0,0,.28),0 0 0 5px rgba(185,215,232,.13),0 0 34px rgba(158,220,255,.28)}50%{box-shadow:0 8px 30px rgba(0,0,0,.3),0 0 0 8px rgba(185,215,232,.2),0 0 48px rgba(158,220,255,.55)}}
+@media(max-width:520px){#enter-invitation{min-width:210px;min-height:56px;margin-top:30px;padding:15px 38px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){#signature.completed #enter-invitation{animation:none}}
+@media(max-width:520px){
+  #signature{padding:18px}
+  .signature-inner{padding:20px 0}
+  .signature-svg{width:100%}.signature-svg.second{width:96%}
+  .signature-kicker{font-size:8px;letter-spacing:.2em}
+}
+@media(prefers-reduced-motion:reduce){
+  /* 손글씨 연출은 사용자의 모션 설정과 관계없이 순차 재생합니다. */
+}
+#main{position:relative;z-index:16;opacity:0;pointer-events:none;transition:opacity 1.35s ease;background:var(--paper);color:var(--ink);min-height:100vh}
+#main.visible{opacity:1;pointer-events:auto}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:62px 22px 58px;position:relative;background:linear-gradient(180deg,#eef2f3,#f5f3ef)}
+.eyebrow{font:9px Arial,sans-serif;letter-spacing:.38em;color:#788d9a;margin-bottom:25px}
+.hero-photo{width:min(82vw,430px);aspect-ratio:3/4;position:relative;overflow:hidden;box-shadow:0 18px 55px #283b4a24;background:#dce5e9}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-photo:after{content:"";position:absolute;inset:0;border:10px solid rgba(255,255,255,.14);pointer-events:none}
+h1{font-weight:400;font-size:clamp(26px,7vw,39px);letter-spacing:.14em;margin:28px 0 11px}
+h1 em{font-style:normal;color:#8baec4;padding:0 5px}
+.date-line{font:10px Arial,sans-serif;letter-spacing:.2em;color:#687984}
+.scroll-note{position:absolute;bottom:20px;font:8px Arial,sans-serif;letter-spacing:.28em;color:#80919a}
+.section{padding:78px 22px;text-align:center;max-width:720px;margin:auto}
+.section h2{font-weight:400;font-size:17px;letter-spacing:.2em;margin:0 0 27px}
+.section p{font-size:13px;line-height:2.25;letter-spacing:.035em;color:#626970;white-space:pre-line}
+.rule{width:32px;height:1px;background:#a8c1d0;margin:27px auto}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:9px;max-width:580px;margin:28px auto}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery .tile{aspect-ratio:3/4;overflow:hidden;background:#dce5e9}
+.gallery .wide{grid-column:span 2;aspect-ratio:16/10}
+.gallery .strip{grid-column:span 2;aspect-ratio:3/4}
+.info-card{background:#e9eef0;padding:30px 20px;margin:24px auto;max-width:430px}
+.info-card strong{display:block;font-weight:400;font-size:16px;letter-spacing:.12em;margin-bottom:10px}
+.info-card small{font:11px/2 Arial,sans-serif;letter-spacing:.06em;color:#687984}
+footer{text-align:center;padding:44px 20px 62px;background:#e9eef0;color:#748895;font:9px Arial,sans-serif;letter-spacing:.24em}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* v15: full-screen centered handwriting overlay and deterministic dismissal */
+#signature{
+  position:fixed!important; inset:0!important; width:100vw!important; height:100vh!important;
+  min-height:100svh; display:flex!important; align-items:center!important; justify-content:center!important;
+  padding:24px!important; margin:0!important; z-index:999!important; overflow:hidden!important;
+}
+#signature .signature-inner{
+  width:min(100%,760px)!important; max-width:760px!important; margin:0 auto!important;
+  display:flex!important; flex-direction:column!important; align-items:center!important;
+  justify-content:center!important; text-align:center!important;
+}
+#signature .signature-writing{width:100%!important; align-items:center!important; justify-content:center!important;}
+#signature .signature-svg{width:min(100%,700px)!important; max-width:700px!important; height:auto!important; margin-left:auto!important; margin-right:auto!important;}
+#signature .signature-svg.second{margin-left:auto!important;margin-right:auto!important;}
+#signature.dismissed{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+#main{position:relative!important;z-index:1000!important;min-height:100vh;opacity:0;transition:opacity 1.35s ease}
+
+#signature.handoff{background:#fff!important;opacity:1!important;visibility:visible!important;z-index:999!important}
+#signature.handoff .light-wash{opacity:0!important}
+#main.visible{opacity:1!important}
+
+
+
+/* v18: refined section boundaries and invitation details */
+.section{position:relative;max-width:760px;padding:94px 24px 100px}
+.section-mark{font:8px Arial,sans-serif;letter-spacing:.32em;color:#8ca6b5;margin-bottom:17px}
+.section h2{font-size:18px;letter-spacing:.22em;margin-bottom:22px;color:#26333b}
+.ornament-rule{display:flex;align-items:center;justify-content:center;gap:13px;width:min(78%,300px);margin:0 auto 30px;color:#9bb8c8;font-size:10px}
+.ornament-rule:before,.ornament-rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#b9cbd4)}
+.ornament-rule:after{transform:scaleX(-1)}
+.invitation-section:before,.gallery-section:before,.wedding-section:before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(72%,460px);height:1px;background:linear-gradient(90deg,transparent,#c8d5da,transparent)}
+.invitation-section{background:linear-gradient(180deg,#f5f3ef,#f0f3f3)}
+.gallery-section{max-width:none;background:#eaf0f2;padding-left:max(22px,calc((100vw - 680px)/2));padding-right:max(22px,calc((100vw - 680px)/2))}
+.gallery-section .gallery{margin-top:34px}
+.wedding-section{background:linear-gradient(180deg,#f5f3ef,#edf2f3)}
+.info-card{position:relative;max-width:470px;margin:34px auto 0;padding:38px 26px 40px;background:rgba(255,255,255,.72);border:1px solid #d5e0e4;box-shadow:0 16px 42px rgba(44,68,81,.07)}
+.info-card:before,.info-card:after{content:"";position:absolute;width:18px;height:18px;border-color:#a9c2ce;border-style:solid}
+.info-card:before{top:9px;left:9px;border-width:1px 0 0 1px}
+.info-card:after{right:9px;bottom:9px;border-width:0 1px 1px 0}
+.info-label{font:8px Arial,sans-serif;letter-spacing:.28em;color:#8ba5b3;margin:0 0 12px}
+.info-card strong{font-size:17px;letter-spacing:.08em;color:#293943;margin-bottom:9px}
+.info-card small{font:12px/1.8 "Noto Serif KR","Batang",serif;letter-spacing:.08em;color:#697b84}
+.info-divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:24px auto;color:#9bb8c8;font-size:10px}
+.info-divider:before,.info-divider:after{content:"";width:62px;height:1px;background:#d4e0e4}
+footer{border-top:1px solid #d5e0e4}
+@media(max-width:520px){
+ .section{padding:76px 20px 82px}
+ .gallery-section{padding-left:16px;padding-right:16px}
+ .info-card{padding:34px 18px}
+ .info-card strong{font-size:15px}
+}
+
+
+/* v20: make section transitions intentional and consistent */
+:root{--section-line:#d8e1e4;--section-ink:#34434b}
+#main{background:#f5f3ef}
+.hero{background:linear-gradient(180deg,#eef2f3 0%,#f5f3ef 100%);padding-bottom:76px}
+.section{
+  width:100%;max-width:none;margin:0;padding:88px 22px 92px;
+  position:relative;text-align:center;isolation:isolate;
+}
+.section:before{
+  content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:min(84%,560px);height:1px;
+  background:linear-gradient(90deg,transparent,var(--section-line) 18%,var(--section-line) 82%,transparent);
+}
+.section:after{
+  content:"✦";position:absolute;top:-6px;left:50%;transform:translateX(-50%);
+  padding:0 12px;background:var(--section-bg,#f5f3ef);color:#9eb7c3;
+  font-size:10px;line-height:12px;
+}
+.invitation-section{--section-bg:#f5f3ef;background:#f5f3ef}
+.gallery-section{--section-bg:#eaf0f2;background:#eaf0f2;padding-left:22px;padding-right:22px}
+.wedding-section{--section-bg:#edf2f3;background:#edf2f3}
+.section-mark{font-size:8px;letter-spacing:.3em;color:#91a7b1;margin:0 0 14px}
+.section h2{font-size:18px;line-height:1.5;letter-spacing:.2em;color:#35434a;margin:0 0 18px}
+.ornament-rule{margin:0 auto 28px;width:min(72%,270px)}
+.section p{max-width:540px;margin-left:auto;margin-right:auto;line-height:2.35}
+.info-card{
+  width:min(100%,480px);margin:30px auto 0;padding:38px 28px 40px;
+  background:rgba(255,255,255,.82);border:1px solid #d8e1e4;
+  box-shadow:0 10px 28px rgba(53,72,82,.045);
+}
+.info-card:before,.info-card:after{width:14px;height:14px;border-color:#a9c0ca}
+.gallery{width:min(100%,620px)}
+footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
+@media(max-width:520px){
+  .hero{padding-left:18px;padding-right:18px}
+  .section{padding:72px 18px 78px}
+  .gallery-section{padding-left:14px;padding-right:14px}
+  .info-card{padding:32px 18px 34px}
+}
+
+
+/* v21: elegant live wedding countdown */
+.countdown-section{
+  width:100%;padding:76px 20px 82px;text-align:center;position:relative;
+  background:linear-gradient(180deg,#f5f3ef 0%,#f0f3f3 100%);
+  border-top:1px solid #dce4e6;border-bottom:1px solid #dce4e6;
+}
+.countdown-section .section-mark{margin-bottom:13px}
+.countdown-section h2{font-size:17px;font-weight:400;letter-spacing:.24em;color:#35434a;margin:0 0 18px}
+.countdown-section .ornament-rule{margin-bottom:30px}
+.countdown-grid{
+  width:min(100%,620px);margin:0 auto;display:grid;
+  grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:center;gap:clamp(5px,2vw,16px);
+}
+.countdown-unit{min-width:0;display:flex;flex-direction:column;align-items:center;gap:9px}
+.countdown-unit strong{
+  font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,6vw,48px);
+  line-height:1;font-weight:400;letter-spacing:.035em;color:#526d7b;
+  font-variant-numeric:tabular-nums;
+}
+.countdown-unit span{font:8px Arial,sans-serif;letter-spacing:.22em;color:#91a6af}
+.countdown-separator{font:24px Georgia,serif;color:#b4c4ca;transform:translateY(-7px)}
+.countdown-message{margin:28px auto 0!important;color:#647780!important;font-size:13px!important;letter-spacing:.06em!important;line-height:1.8!important}
+@media(max-width:420px){
+ .countdown-section{padding:64px 12px 68px}
+ .countdown-grid{gap:4px}
+ .countdown-unit strong{font-size:clamp(25px,7vw,34px)}
+ .countdown-unit span{font-size:7px;letter-spacing:.14em}
+ .countdown-separator{font-size:19px}
+ .countdown-message{font-size:12px!important}
+}
+
+
+/* v22: unify wedding details and countdown into one composed section */
+.wedding-section{
+  --section-bg:#edf2f3;
+  background:linear-gradient(180deg,#edf2f3 0%,#f1f4f3 100%)!important;
+  padding:76px 22px 84px!important;
+}
+.wedding-section:before{display:none!important}
+.wedding-section .info-card{margin:28px auto 0}
+.countdown-panel{
+  width:min(100%,620px);margin:42px auto 0;padding:30px 24px 26px;
+  position:relative;background:rgba(255,255,255,.42);
+  border:1px solid rgba(194,210,216,.72);
+  box-shadow:0 8px 24px rgba(53,72,82,.035);
+}
+.countdown-panel:before,.countdown-panel:after{
+  content:"";position:absolute;left:50%;transform:translateX(-50%);
+  width:46px;height:1px;background:#b9cbd2;
+}
+.countdown-panel:before{top:-1px}
+.countdown-panel:after{bottom:-1px}
+.countdown-section{
+  width:100%;padding:0!important;margin:0!important;
+  text-align:center;position:relative;background:transparent!important;
+  border:0!important;
+}
+.countdown-section .section-mark{margin:0 0 11px}
+.countdown-section h2{font-size:15px;margin:0 0 15px;letter-spacing:.22em}
+.countdown-section .ornament-rule{margin:0 auto 24px}
+.countdown-grid{width:min(100%,560px)}
+.countdown-message{margin-top:22px!important}
+.invitation-section:before{background:linear-gradient(90deg,transparent,#d7e1e4 18%,#d7e1e4 82%,transparent)}
+@media(max-width:520px){
+ .wedding-section{padding:64px 16px 72px!important}
+ .countdown-panel{margin-top:32px;padding:26px 12px 23px}
+}
+
+
+.countdown-panel .section-mark{font:8px Arial,sans-serif;letter-spacing:.3em;color:#91a7b1;margin:0 0 11px}
+.countdown-panel h2{font-size:15px;font-weight:400;letter-spacing:.22em;color:#35434a;margin:0 0 15px}
+.countdown-panel .ornament-rule{margin:0 auto 24px}
+.countdown-panel .countdown-grid{width:min(100%,560px)}
+.countdown-panel .countdown-message{margin:22px auto 0!important}
+
+
+/* v23: countdown as its own large, clearly defined feature panel */
+.wedding-section{
+  background:linear-gradient(180deg,#f3f5f4 0%,#f5f3ef 100%)!important;
+  padding:78px 22px 90px!important;
+}
+.wedding-section .info-card{
+  background:rgba(255,255,255,.88);
+  border:1px solid #d5e0e4;
+  box-shadow:0 12px 32px rgba(55,75,86,.055);
+}
+.countdown-panel{
+  width:min(100%,820px)!important;
+  min-height:300px;
+  margin:54px auto 0!important;
+  padding:48px clamp(18px,5vw,56px) 44px!important;
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,#e3edf1 0%,#edf3f4 48%,#e1ebef 100%)!important;
+  border:1px solid #c6d6dc!important;
+  box-shadow:0 18px 46px rgba(58,82,94,.09)!important;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+}
+.countdown-panel:before{
+  content:"";position:absolute;inset:12px;
+  border:1px solid rgba(158,184,195,.52);
+  pointer-events:none;
+}
+.countdown-panel:after{
+  content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:88px;height:2px;background:#9fbac6;
+}
+.countdown-panel .countdown-section{
+  position:relative;z-index:1;width:100%;
+}
+.countdown-panel .section-mark{
+  font-size:9px!important;letter-spacing:.34em!important;color:#7895a3!important;
+  margin-bottom:15px!important;
+}
+.countdown-panel h2{
+  font-family:"Noto Serif KR","Batang",serif!important;
+  font-size:clamp(19px,2.4vw,23px)!important;
+  letter-spacing:.25em!important;color:#344b57!important;
+  margin-bottom:18px!important;
+}
+.countdown-panel .ornament-rule{margin:0 auto 36px!important;width:min(70%,320px)!important}
+.countdown-panel .countdown-grid{
+  width:min(100%,660px)!important;
+  grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;
+  gap:clamp(8px,2.4vw,24px)!important;
+}
+.countdown-panel .countdown-unit{gap:12px!important}
+.countdown-panel .countdown-unit strong{
+  font-size:clamp(38px,6.2vw,58px)!important;
+  color:#496775!important;letter-spacing:.025em!important;
+}
+.countdown-panel .countdown-unit span{
+  font-size:9px!important;letter-spacing:.25em!important;color:#829da8!important;
+}
+.countdown-panel .countdown-separator{
+  font-size:30px!important;color:#a8bec7!important;transform:translateY(-8px);
+}
+.countdown-panel .countdown-message{
+  margin:34px auto 0!important;padding-top:20px;
+  width:min(100%,460px);border-top:1px solid rgba(148,174,185,.48);
+  color:#526c78!important;font-size:14px!important;letter-spacing:.08em!important;
+}
+@media(max-width:520px){
+ .wedding-section{padding:64px 16px 76px!important}
+ .countdown-panel{
+   width:100%!important;min-height:260px;margin-top:40px!important;
+   padding:38px 14px 34px!important;
+ }
+ .countdown-panel:before{inset:8px}
+ .countdown-panel .countdown-grid{gap:5px!important}
+ .countdown-panel .countdown-unit strong{font-size:clamp(27px,8vw,38px)!important}
+ .countdown-panel .countdown-unit span{font-size:7px!important;letter-spacing:.14em!important}
+ .countdown-panel .countdown-separator{font-size:20px!important}
+ .countdown-panel .countdown-message{font-size:12px!important;margin-top:27px!important;padding-top:16px}
+}
+
+
+/* v24: framed, romantic invitation message section */
+.invitation-section{
+  --section-bg:#f5f3ef;
+  width:100%;max-width:none!important;
+  padding:104px 22px 108px!important;
+  background:linear-gradient(180deg,#f5f3ef 0%,#f0f3f2 52%,#f5f3ef 100%)!important;
+  position:relative;isolation:isolate;
+}
+.invitation-section:before{
+  content:"";position:absolute;inset:42px max(22px,calc((100% - 780px)/2));
+  width:auto;height:auto;left:auto;top:42px;transform:none;
+  border:1px solid #d5e0e2;background:rgba(255,255,255,.34);
+  pointer-events:none;z-index:-1;
+}
+.invitation-section:after{
+  content:"❦";position:absolute;top:31px;left:50%;transform:translateX(-50%);
+  padding:0 16px;background:#f3f4f1;color:#9db5bf;font-size:18px;line-height:24px;
+}
+.invitation-section .section-mark{
+  color:#8da7b2!important;font-size:9px!important;letter-spacing:.34em!important;
+  margin-bottom:18px!important;
+}
+.invitation-section h2{
+  font-family:"Noto Serif KR","Batang",serif!important;
+  font-size:clamp(19px,2.6vw,24px)!important;
+  font-weight:400!important;letter-spacing:.13em!important;
+  color:#34454d!important;margin:0 0 18px!important;
+}
+.invitation-section .ornament-rule{
+  width:min(68%,280px)!important;margin:0 auto 34px!important;
+}
+.invitation-section p{
+  position:relative;max-width:520px!important;margin:0 auto!important;
+  padding:0 14px;color:#687a81!important;
+  font-family:"Noto Serif KR","Batang",serif!important;
+  font-size:14px!important;line-height:2.5!important;
+  letter-spacing:.045em!important;white-space:pre-line;
+}
+.invitation-section p:before,.invitation-section p:after{
+  content:"";display:block;width:26px;height:1px;background:#c4d3d8;margin:0 auto 22px;
+}
+.invitation-section p:after{margin:22px auto 0}
+@media(max-width:520px){
+ .invitation-section{padding:88px 16px 92px!important}
+ .invitation-section:before{inset:34px 12px}
+ .invitation-section:after{top:24px}
+ .invitation-section p{font-size:13px!important;line-height:2.35!important;padding:0 8px}
+}
+
+
+/* v25: repair invitation frame stacking and make the decoration fully visible */
+.invitation-section{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden;
+  padding:112px 24px 112px!important;
+  background:linear-gradient(180deg,#f4f3ef 0%,#eef2f1 52%,#f4f3ef 100%)!important;
+}
+.invitation-section:before{
+  content:""!important;
+  position:absolute!important;
+  inset:42px max(22px,calc((100% - 780px)/2))!important;
+  width:auto!important;height:auto!important;
+  left:auto!important;right:max(22px,calc((100% - 780px)/2))!important;
+  top:42px!important;bottom:42px!important;
+  transform:none!important;
+  border:1px solid #d5e0e2!important;
+  background:rgba(255,255,255,.28)!important;
+  pointer-events:none!important;
+  z-index:0!important;
+}
+.invitation-section:after{
+  content:"✦"!important;
+  position:absolute!important;top:34px!important;left:50%!important;
+  transform:translateX(-50%)!important;
+  padding:0 14px!important;background:#f4f3ef!important;
+  color:#91aeb9!important;font-size:14px!important;line-height:18px!important;
+  z-index:2!important;
+}
+.invitation-section>*{
+  position:relative!important;
+  z-index:1!important;
+}
+.invitation-section .section-mark{margin-top:0!important}
+.invitation-section p{
+  white-space:pre-line!important;
+  max-width:520px!important;
+}
+@media(max-width:520px){
+  .invitation-section{padding:94px 18px 96px!important}
+  .invitation-section:before{
+    inset:36px 12px!important;right:12px!important;bottom:36px!important;
+  }
+  .invitation-section:after{top:27px!important}
+}
+
+
+/* v26: real HTML frame (not pseudo-element) for reliable four-sided border */
+.invitation-section{
+  width:100%!important;max-width:none!important;
+  padding:82px 22px 88px!important;
+  background:linear-gradient(180deg,#f4f3ef 0%,#eef2f1 52%,#f4f3ef 100%)!important;
+  position:relative!important;overflow:visible!important;
+}
+.invitation-section:before,.invitation-section:after{content:none!important;display:none!important}
+.invitation-section .invitation-frame{
+  position:relative;width:min(100%,780px);margin:0 auto;
+  padding:64px 28px 62px;
+  border:1px solid #cbd9dd;
+  background:rgba(255,255,255,.30);
+  box-shadow:inset 0 0 0 7px rgba(255,255,255,.22);
+  text-align:center;
+}
+.invitation-section .invitation-frame:before,
+.invitation-section .invitation-frame:after{
+  content:"✦";position:absolute;left:50%;transform:translateX(-50%);
+  color:#91aeb9;background:#f1f3f0;padding:0 13px;
+  font-size:13px;line-height:18px;
+}
+.invitation-section .invitation-frame:before{top:-9px}
+.invitation-section .invitation-frame:after{bottom:-9px}
+.invitation-section .section-mark{margin:0 0 18px!important}
+.invitation-section h2{margin:0 0 18px!important}
+.invitation-section .ornament-rule{margin:0 auto 34px!important}
+.invitation-section p{margin:0 auto!important}
+.invitation-section p:before,.invitation-section p:after{content:"";display:block;width:30px;height:1px;background:#bdcfd5;margin:0 auto 22px}
+.invitation-section p:after{margin:22px auto 0}
+@media(max-width:520px){
+ .invitation-section{padding:64px 14px 70px!important}
+ .invitation-section .invitation-frame{padding:50px 16px 48px}
+}
+
+
+/* v28 — structural redesign: editorial hero + aligned event cards + quiet gallery */
+:root{--paper:#f7f6f2;--ink:#34434b;--muted:#7b8b91;--line:#d6e0e3;--mist:#e8f0f2;--accent:#8ba9b5}
+html,body{margin:0;background:var(--paper)!important;color:var(--ink)!important}
+#main{background:var(--paper)!important;color:var(--ink)!important}
+
+/* HERO: image and typography are deliberately separated into two columns */
+.hero{
+  width:100%;min-height: min(820px,100svh)!important;
+  display:grid!important;grid-template-columns:minmax(320px,.82fr) minmax(480px,1.18fr)!important;
+  align-items:center!important;gap:clamp(36px,6vw,100px)!important;
+  padding:clamp(48px,7vw,100px) max(6vw,24px)!important;
+  background:#f1f4f3!important;text-align:left!important;
+}
+.hero-copy{height:100%;min-height:520px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:22px 0}
+.hero .eyebrow{margin:0!important;font-size:9px!important;letter-spacing:.34em!important;color:#8299a2!important}
+.hero-title-wrap{margin:auto 0;width:100%}
+.hero-overline{display:block;font:8px Arial,sans-serif;letter-spacing:.32em;color:#91aab3;margin-bottom:22px}
+.hero h1{
+  font-family:"Noto Serif KR","Batang",serif!important;
+  font-size:clamp(42px,5.6vw,76px)!important;line-height:1.35!important;
+  letter-spacing:.12em!important;color:#34434b!important;margin:0!important;
+}
+.hero h1 em{font-style:normal;color:#9ab6c1!important;padding:0 4px}
+.hero-ornament{display:flex;align-items:center;gap:14px;width:190px;margin:28px 0;color:#9ab6c1;font-size:11px}
+.hero-ornament:before,.hero-ornament:after{content:"";height:1px;flex:1;background:#cbd8dc}
+.hero-note{font:13px/2.2 "Noto Serif KR","Batang",serif;color:#78888e;letter-spacing:.08em;margin:0!important;white-space:normal!important}
+.hero .scroll-note{position:static!important;font:8px Arial,sans-serif!important;letter-spacing:.25em!important;color:#91a3aa!important}
+.hero .scroll-note span{font-size:14px;margin-left:8px;color:#8ba9b5}
+.hero-photo{
+  width:100%!important;max-width:none!important;aspect-ratio:1.18/1!important;
+  overflow:hidden;border:10px solid rgba(255,255,255,.8);
+  box-shadow:0 24px 65px rgba(53,74,83,.13)!important;background:#e1e9eb;
+}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.hero-photo:after{inset:0!important;border:1px solid rgba(255,255,255,.8)!important}
+
+/* EVENT: a single section heading followed by two genuinely aligned cards */
+.wedding-section{
+  width:100%!important;max-width:none!important;margin:0!important;
+  padding:86px 28px 94px!important;background:#f8f7f3!important;
+}
+.wedding-section>.section-mark{margin:0 0 12px!important}
+.wedding-section>h2{font-size:21px!important;letter-spacing:.22em!important;color:#34434b!important;margin:0 0 15px!important}
+.wedding-section>.ornament-rule{margin:0 auto 36px!important}
+.wedding-layout{
+  width:min(100%,1120px);margin:0 auto;
+  display:grid;grid-template-columns:minmax(280px,.82fr) minmax(440px,1.18fr);
+  gap:22px;align-items:stretch;
+}
+.wedding-layout .info-card,.wedding-layout .countdown-panel{
+  width:100%!important;max-width:none!important;min-height:330px!important;
+  margin:0!important;box-sizing:border-box;
+}
+.wedding-layout .info-card{
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  padding:40px 28px!important;background:#fff!important;
+  border:1px solid var(--line)!important;box-shadow:0 10px 28px rgba(50,70,80,.045)!important;
+}
+.wedding-layout .info-card:before,.wedding-layout .info-card:after{width:15px!important;height:15px!important}
+.wedding-layout .info-label{font-size:8px!important;letter-spacing:.28em!important;color:#91aab3!important}
+.wedding-layout .info-card strong{font-size:17px!important;letter-spacing:.07em!important;color:#34434b!important}
+.wedding-layout .info-card small{font-size:12px!important;color:#78888e!important}
+.wedding-layout .countdown-panel{
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  padding:38px clamp(20px,3vw,42px)!important;
+  background:#e7eff2!important;border:1px solid #cbd9de!important;
+  box-shadow:0 10px 28px rgba(50,70,80,.045)!important;
+}
+.wedding-layout .countdown-panel:before{
+  inset:9px!important;left:9px!important;right:9px!important;top:9px!important;bottom:9px!important;
+  width:auto!important;height:auto!important;transform:none!important;
+  border:1px solid rgba(167,190,199,.52)!important;background:none!important;
+}
+.wedding-layout .countdown-panel:after{display:none!important}
+.wedding-layout .countdown-panel .section-mark{margin-bottom:12px!important}
+.wedding-layout .countdown-panel h2{font-size:18px!important;letter-spacing:.2em!important;margin:0 0 14px!important}
+.wedding-layout .countdown-panel .ornament-rule{margin:0 auto 30px!important}
+.wedding-layout .countdown-grid{width:100%!important;gap:clamp(4px,1vw,14px)!important}
+.wedding-layout .countdown-unit strong{font-size:clamp(29px,3.2vw,45px)!important}
+.wedding-layout .countdown-unit span{font-size:8px!important}
+.wedding-layout .countdown-separator{font-size:21px!important}
+.wedding-layout .countdown-message{
+  width:88%!important;margin:25px auto 0!important;padding-top:16px!important;
+  border-top:1px solid rgba(148,174,185,.55)!important;font-size:12px!important;
+}
+
+/* INVITATION: centered paper card, consistent width and generous breathing room */
+.invitation-section{
+  width:100%!important;max-width:none!important;margin:0!important;
+  padding:88px 24px!important;background:#eef2f1!important;
+}
+.invitation-section .invitation-frame{
+  width:min(100%,900px)!important;padding:66px 32px 62px!important;
+  margin:0 auto!important;background:#fbfbf8!important;border:1px solid var(--line)!important;
+  box-shadow:0 14px 36px rgba(53,74,83,.055)!important;
+}
+.invitation-section .invitation-frame:before,.invitation-section .invitation-frame:after{background:#fbfbf8!important}
+.invitation-section h2{font-size:22px!important;color:#34434b!important}
+.invitation-section p{font-size:14px!important;line-height:2.5!important;color:#718187!important}
+
+/* GALLERY: consistent tiles, controlled widths and whitespace */
+.gallery-section{
+  width:100%!important;max-width:none!important;margin:0!important;
+  padding:86px 28px 94px!important;background:#f7f6f2!important;
+}
+.gallery-section>.section-mark{margin-bottom:12px!important}
+.gallery-section>h2{font-size:21px!important;letter-spacing:.22em!important;margin-bottom:14px!important}
+.gallery-section>.ornament-rule{margin-bottom:32px!important}
+.gallery{
+  width:min(100%,1040px)!important;max-width:1040px!important;margin:0 auto!important;
+  display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important;
+}
+.gallery .tile,.gallery .wide,.gallery .strip{
+  grid-column:auto!important;aspect-ratio:4/5!important;overflow:hidden;
+  border:5px solid #fff!important;box-shadow:0 6px 20px rgba(45,65,75,.07)!important;
+}
+.gallery .wide{grid-column:span 2!important;aspect-ratio:8/5!important}
+.gallery .tile img{transition:transform .5s ease}
+.gallery .tile:hover img{transform:scale(1.025)}
+footer{padding:42px 20px 52px!important;background:#e6edef!important;border-top:1px solid #d6e0e3!important;color:#81949b!important}
+
+/* Tablet and phone layouts are intentionally stacked, not squeezed */
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr!important;gap:28px!important;min-height:0!important;padding:62px 7vw 74px!important}
+ .hero-copy{min-height:300px;padding:0}
+ .hero-title-wrap{margin:52px 0}
+ .hero-photo{aspect-ratio:16/10!important;order:-1}
+ .hero .eyebrow{order:-2}
+ .wedding-layout{grid-template-columns:1fr;max-width:650px;gap:16px}
+ .wedding-layout .info-card{min-height:260px!important}
+ .wedding-layout .countdown-panel{min-height:285px!important}
+ .gallery{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:560px){
+ .hero{padding:46px 16px 62px!important;gap:20px!important}
+ .hero-photo{aspect-ratio:4/3!important;border-width:6px}
+ .hero-copy{min-height:280px}
+ .hero-title-wrap{margin:42px 0}
+ .hero h1{font-size:clamp(38px,10vw,54px)!important}
+ .wedding-section{padding:62px 14px 68px!important}
+ .wedding-layout{gap:13px}
+ .wedding-layout .info-card{min-height:230px!important;padding:30px 18px!important}
+ .wedding-layout .countdown-panel{min-height:245px!important;padding:30px 14px!important}
+ .wedding-layout .countdown-unit strong{font-size:clamp(25px,7vw,34px)!important}
+ .wedding-layout .countdown-unit span{font-size:7px!important;letter-spacing:.14em!important}
+ .wedding-layout .countdown-separator{font-size:17px!important}
+ .invitation-section{padding:62px 14px!important}
+ .invitation-section .invitation-frame{padding:50px 18px!important}
+ .invitation-section h2{font-size:18px!important}
+ .invitation-section p{font-size:13px!important;line-height:2.3!important}
+ .gallery-section{padding:62px 14px 70px!important}
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .gallery .wide{grid-column:span 2!important}
+ .gallery .tile,.gallery .wide,.gallery .strip{border-width:3px!important}
+}
+
+
+/* v29: complete the gallery with all 13 supplied photographs */
+.gallery .tile img{display:block;width:100%;height:100%;object-fit:cover}
+@media(min-width:901px){
+  .gallery .tile:nth-last-child(1){grid-column:span 2!important;aspect-ratio:8/5!important}
+}
+
+
+/* Directions section — map-led, calm editorial layout */
+.directions-section{
+  width:100%!important;max-width:none!important;margin:0!important;
+  padding:clamp(64px,8vw,104px) 24px clamp(70px,9vw,112px)!important;
+  background:linear-gradient(180deg,#edf3f4 0%,#e7eff1 100%)!important;
+  border-top:1px solid #d6e1e4!important;
+}
+.directions-inner{width:min(100%,1040px);margin:0 auto;text-align:center}
+.directions-section .section-mark{font-size:8px!important;letter-spacing:.32em!important;color:#819aa4!important;margin:0 0 12px!important}
+.directions-section h2{font-size:clamp(22px,3vw,28px)!important;letter-spacing:.16em!important;color:#35464d!important;margin:0 0 15px!important}
+.directions-section .ornament-rule{margin:0 auto 34px!important}
+.directions-map-frame{
+  position:relative;width:100%;padding:12px;background:#fff;
+  border:1px solid #cbd9de;box-shadow:0 18px 45px rgba(54,77,87,.10);
+}
+.directions-map-frame img{display:block;width:100%;height:auto;aspect-ratio:1031/513;object-fit:contain;background:#e2e9ec}
+.map-caption{
+  display:flex;justify-content:center;align-items:center;gap:9px;
+  padding:13px 8px 3px;font:8px/1.4 Arial,sans-serif;letter-spacing:.22em;color:#82979f;
+}
+.map-heart{font-size:13px;color:#c78c8d}
+.directions-copy{
+  width:min(100%,820px);margin:30px auto 0;padding:38px clamp(20px,4vw,52px) 36px;
+  background:rgba(255,255,255,.78);border:1px solid #d4e0e3;
+  box-shadow:0 10px 30px rgba(54,77,87,.045);text-align:center;
+}
+.directions-kicker{font:8px Arial,sans-serif;letter-spacing:.28em;color:#91a8b0;margin-bottom:13px}
+.directions-copy h3{font-size:clamp(17px,2vw,21px);font-weight:400;letter-spacing:.08em;color:#3d5058;margin:0 0 22px}
+.directions-lead{font-size:14px;line-height:1.9;color:#4f626a;margin:0 0 10px}
+.directions-description{max-width:670px;margin:0 auto;color:#718087;font-size:13px;line-height:2.15;word-break:keep-all}
+.directions-notice{
+  margin:28px auto 0;max-width:680px;padding:18px 20px;
+  background:#f4f7f7;border:1px solid #d8e2e4;border-left:3px solid #9bb8c3;text-align:left;
+}
+.notice-label{display:block;margin-bottom:9px;font:8px Arial,sans-serif;letter-spacing:.24em;color:#829ba4}
+.directions-notice p{display:flex;align-items:flex-start;gap:10px;margin:0;color:#596b72;font-size:13px;line-height:1.8;word-break:keep-all}
+.notice-icon{display:inline-grid;place-items:center;flex:0 0 18px;width:18px;height:18px;border-radius:50%;background:#9bb8c3;color:white;font:bold 12px Arial;margin-top:1px}
+.directions-notice strong{color:#354b54;font-weight:600}
+@media(max-width:600px){
+ .directions-section{padding:58px 14px 68px!important}
+ .directions-map-frame{padding:6px}
+ .map-caption{font-size:7px;letter-spacing:.16em}
+ .directions-copy{margin-top:18px;padding:30px 18px 26px}
+ .directions-lead{font-size:13px}
+ .directions-description{font-size:12px;line-height:2}
+ .directions-notice{margin-top:22px;padding:15px 14px}
+ .directions-notice p{font-size:12px}
+}
+
+
+/* Congratulatory gift — quiet, centered account card */
+.gift-section{
+  width:100%!important;max-width:none!important;margin:0!important;
+  padding:clamp(66px,8vw,100px) 24px clamp(72px,9vw,108px)!important;
+  background:#f8f7f3!important;border-top:1px solid #e0e6e5!important;
+}
+.gift-inner{width:min(100%,900px);margin:0 auto;text-align:center}
+.gift-section .section-mark{font-size:8px!important;letter-spacing:.32em!important;color:#8aa3ac!important;margin:0 0 12px!important}
+.gift-section h2{font-size:clamp(22px,3vw,28px)!important;letter-spacing:.16em!important;color:#35464d!important;margin:0 0 15px!important}
+.gift-section .ornament-rule{margin:0 auto 26px!important}
+.gift-message{margin:0 auto 32px!important;color:#74848a!important;font-size:13px!important;line-height:2.15!important;letter-spacing:.035em;word-break:keep-all}
+.gift-account-card{
+  position:relative;width:min(100%,540px);margin:0 auto;padding:30px 28px 25px;
+  background:linear-gradient(145deg,#fff 0%,#f5f8f7 100%);
+  border:1px solid #d4e0e2;box-shadow:0 14px 36px rgba(53,76,85,.07);
+}
+.gift-account-card:before,.gift-account-card:after{
+  content:"";position:absolute;width:18px;height:18px;border-color:#a9c0c7;border-style:solid;pointer-events:none
+}
+.gift-account-card:before{top:9px;left:9px;border-width:1px 0 0 1px}
+.gift-account-card:after{right:9px;bottom:9px;border-width:0 1px 1px 0}
+.gift-card-top{display:flex;justify-content:center;align-items:center;gap:12px;color:#91a8b0;font:8px Arial,sans-serif;letter-spacing:.25em}
+.gift-flower{font-size:10px;color:#a5bdc4}
+.gift-account-label{margin-top:25px;color:#7c8d93;font-size:12px;letter-spacing:.14em}
+.gift-account-number{margin:12px 0 20px;color:#344b55;font-family:Georgia,serif;font-size:clamp(27px,5vw,36px);letter-spacing:.12em;font-variant-numeric:tabular-nums}
+.gift-copy-button{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:180px;
+  padding:12px 22px;border:1px solid #8faeb9;background:#eaf1f2;color:#405963;
+  font-size:12px;letter-spacing:.08em;cursor:pointer;transition:background .2s ease,border-color .2s ease,transform .2s ease
+}
+.gift-copy-button:hover{background:#dfeaed;border-color:#789ba8}
+.gift-copy-button:active{transform:translateY(1px)}
+.gift-copy-button:focus-visible{outline:2px solid #789ba8;outline-offset:3px}
+.copy-icon{
+  position:relative;display:inline-block;width:14px;height:15px;flex:0 0 14px;
+  color:#607f8b;box-sizing:border-box
+}
+.copy-icon:before,.copy-icon:after{
+  content:"";position:absolute;width:8px;height:10px;border:1.3px solid currentColor;
+  border-radius:1px;box-sizing:border-box;background:#eaf1f2
+}
+.copy-icon:before{left:1px;top:1px;opacity:.72}
+.copy-icon:after{left:4px;top:4px;background:#eaf1f2}
+.gift-copy-feedback{min-height:17px;margin:12px 0 0;color:#8a999e;font-size:10px;letter-spacing:.04em}
+.gift-footnote{margin-top:28px;color:#a0afb3;font:8px Arial,sans-serif;letter-spacing:.24em}
+@media(max-width:600px){
+ .gift-section{padding:58px 16px 68px!important}
+ .gift-message{font-size:12px!important;margin-bottom:25px!important}
+ .gift-account-card{padding:27px 18px 22px}
+ .gift-account-number{letter-spacing:.1em}
+ .gift-copy-button{min-width:170px}
+}
+
+
+/* Closing thank-you section */
+.thankyou-section{
+  width:100%!important;max-width:none!important;margin:0!important;
+  padding:clamp(66px,8vw,100px) 24px clamp(62px,8vw,90px)!important;
+  background:linear-gradient(180deg,#edf2f2 0%,#f7f6f2 100%)!important;
+  border-top:1px solid #d9e2e3!important;
+}
+.thankyou-inner{width:min(100%,1120px);margin:0 auto;text-align:center}
+.thankyou-section .section-mark{font-size:8px!important;letter-spacing:.34em!important;color:#849da5!important;margin:0 0 12px!important}
+.thankyou-section h2{font-size:clamp(22px,3vw,28px)!important;letter-spacing:.18em!important;color:#35464d!important;margin:0 0 15px!important}
+.thankyou-section .ornament-rule{margin:0 auto 34px!important}
+.thankyou-photo{
+  position:relative;width:100%;margin:0 auto;padding:9px;
+  background:#fff;border:1px solid #d4dfe1;
+  box-shadow:0 20px 52px rgba(48,69,78,.12);
+}
+.thankyou-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
+.thankyou-photo figcaption{
+  padding:13px 8px 3px;color:#91a4aa;
+  font:8px Arial,sans-serif;letter-spacing:.25em;
+}
+.thankyou-message{padding:34px 16px 0;text-align:center}
+.thankyou-divider{display:block;color:#9bb7c0;font-size:11px;margin-bottom:16px}
+.thankyou-message p{margin:0;color:#4d6068;font-size:15px;line-height:2.15;letter-spacing:.045em}
+.thankyou-message .thankyou-sub{margin-top:10px;color:#87969b;font-size:12px}
+.thankyou-message .thankyou-signature{margin-top:22px;color:#536d77;font-family:Georgia,serif;font-size:12px;letter-spacing:.19em}
+.thankyou-signature span{color:#9bb7c0;font-size:13px;padding:0 5px}
+@media(max-width:600px){
+ .thankyou-section{padding:58px 14px 64px!important}
+ .thankyou-section .ornament-rule{margin-bottom:26px!important}
+ .thankyou-photo{padding:5px}
+ .thankyou-photo figcaption{font-size:7px;letter-spacing:.16em;padding-top:10px}
+ .thankyou-message{padding:27px 8px 0}
+ .thankyou-message p{font-size:13px}
+ .thankyou-message .thankyou-sub{font-size:11px;line-height:1.9}
+ .thankyou-message .thankyou-signature{font-size:10px;letter-spacing:.13em;margin-top:19px}
+}
+
+
+/* Alignment hardening: keep the closing copy centered in the full section */
+.thankyou-section{display:block!important;box-sizing:border-box!important;text-align:center!important}
+.thankyou-section .thankyou-inner{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  width:100%!important;max-width:1120px!important;margin-left:auto!important;margin-right:auto!important;
+  box-sizing:border-box!important;text-align:center!important;
+}
+.thankyou-section .thankyou-message{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;width:100%!important;max-width:760px!important;
+  margin:0 auto!important;padding:34px 16px 0!important;box-sizing:border-box!important;
+  text-align:center!important;align-self:center!important;
+}
+.thankyou-section .thankyou-message p{
+  display:block!important;width:100%!important;max-width:100%!important;
+  margin-left:auto!important;margin-right:auto!important;text-align:center!important;
+}
+.thankyou-section .thankyou-message .thankyou-signature{width:100%!important;text-align:center!important}
+
+
+/* Clean handoff: remove the handwritten lettering before the invitation fades in */
+#signature.handoff .signature-inner{
+  opacity:0!important;
+  visibility:hidden!important;
+  transition:opacity .12s ease!important;
+  animation:none!important;
+  pointer-events:none!important;
+}
+#signature.handoff .signature-writing,
+#signature.handoff .signature-kicker,
+#signature.handoff .signature-line,
+#signature.handoff .signature-sub{
+  opacity:0!important;
+  visibility:hidden!important;
+}
+#signature.handoff .light-wash{opacity:0!important}
+#signature.handoff{background:#fff!important}
+
+
+/* Fixed BGM controls: appear only after the invitation has fully entered */
+#bgm-controls{
+  position:fixed;top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));
+  z-index:3000;display:flex;align-items:center;gap:10px;padding:9px 12px;
+  border:1px solid rgba(128,157,174,.34);border-radius:999px;
+  background:rgba(248,250,250,.92);box-shadow:0 5px 22px rgba(35,55,68,.10);
+  color:#344a57;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  opacity:0;visibility:hidden;transform:translateY(-8px);
+  transition:opacity .35s ease,transform .35s ease,visibility .35s ease;
+  font-family:Arial,"Noto Sans KR",sans-serif;
+}
+#bgm-controls.visible{opacity:1;visibility:visible;transform:translateY(0)}
+#bgm-toggle{
+  appearance:none;border:0;background:transparent;color:inherit;display:flex;align-items:center;gap:7px;
+  padding:2px 0;cursor:pointer;font-size:11px;letter-spacing:.04em;white-space:nowrap;
+}
+#bgm-toggle .bgm-icon{font-size:15px;line-height:1}
+#bgm-toggle[aria-pressed="true"]{color:#527d94}
+#bgm-volume-wrap{display:flex;align-items:center;gap:7px;padding-left:10px;border-left:1px solid rgba(128,157,174,.3)}
+#bgm-volume-icon{font-size:13px;color:#7894a3}
+#bgm-volume{width:76px;height:3px;accent-color:#83aabd;cursor:pointer}
+#bgm-volume-value{min-width:27px;text-align:right;font-size:10px;color:#71818a;font-variant-numeric:tabular-nums}
+@media(max-width:480px){
+  #bgm-controls{top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));gap:8px;padding:8px 10px}
+  #bgm-toggle{font-size:10px}
+  #bgm-volume{width:58px}
+}
+
+
+/* v12: airy sky-blue rose petals drifting across the main invitation only */
+#rose-petal-layer{
+  position:fixed; inset:0; z-index:30; overflow:hidden; pointer-events:none;
+  opacity:0; visibility:hidden; transition:opacity 1.2s ease, visibility 1.2s ease;
+}
+#main.visible #rose-petal-layer{opacity:1;visibility:visible}
+.rose-petal{
+  position:absolute; top:-12vh; left:var(--left); width:var(--size); height:calc(var(--size) * 1.42);
+  display:block; border-radius:82% 8% 78% 12%;
+  background:linear-gradient(145deg,rgba(210,241,255,.98) 0%,rgba(130,202,239,.96) 42%,rgba(75,155,205,.92) 100%);
+  box-shadow:inset -2px -2px 4px rgba(42,111,157,.18),0 2px 8px rgba(74,153,199,.16);
+  opacity:var(--alpha); transform-origin:50% 50%;
+  animation:rosePetalFall var(--duration) linear var(--delay) infinite;
+  will-change:transform;
+}
+.rose-petal:after{
+  content:""; position:absolute; left:48%; top:13%; width:1px; height:72%;
+  background:linear-gradient(to bottom,rgba(255,255,255,.62),rgba(255,255,255,0));
+  transform:rotate(18deg); border-radius:2px;
+}
+@keyframes rosePetalFall{
+  0%{transform:translate3d(0,-12vh,0) rotate(0deg) scale(.82)}
+  25%{transform:translate3d(var(--sway),20vh,0) rotate(115deg) scale(1)}
+  55%{transform:translate3d(calc(var(--sway) * -0.65),58vh,0) rotate(265deg) scale(.94)}
+  100%{transform:translate3d(var(--drift),116vh,0) rotate(520deg) scale(.78)}
+}
+@media(prefers-reduced-motion:reduce){.rose-petal{animation-duration:36s!important;opacity:.38}}
+
+
+
+/* v13: compact petals + OUR MOMENTS-only fullscreen gallery viewer */
+.gallery .tile img{cursor:zoom-in}
+#moments-lightbox{
+  position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;
+  padding:22px 64px;background:rgba(12,20,27,.94);backdrop-filter:blur(8px);
+  opacity:0;visibility:hidden;pointer-events:none;transition:opacity .24s ease,visibility .24s ease;
+}
+#moments-lightbox.open{opacity:1;visibility:visible;pointer-events:auto}
+#moments-lightbox[aria-hidden="true"]{pointer-events:none}
+#moments-lightbox .lightbox-image-wrap{pointer-events:none}
+#moments-lightbox img{pointer-events:none}
+.gallery .tile{cursor:zoom-in}
+.gallery .tile img{position:relative;z-index:1;pointer-events:auto;touch-action:manipulation}
+#moments-lightbox .lightbox-image-wrap{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-width:0}
+#moments-lightbox img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 12px 55px rgba(0,0,0,.4);user-select:none;-webkit-user-drag:none}
+/* Lightbox controls: quiet ivory glass buttons with clean CSS chevrons */
+#moments-lightbox button{position:absolute;display:flex;align-items:center;justify-content:center;border:1px solid rgba(226,239,244,.72);color:#526b78;background:linear-gradient(145deg,rgba(250,249,244,.97),rgba(222,237,243,.94));border-radius:16px;cursor:pointer;box-shadow:0 7px 24px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .2s ease,box-shadow .2s ease,transform .2s ease,border-color .2s ease}
+#moments-lightbox button:hover{background:linear-gradient(145deg,#fff,#e5f2f7);border-color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.3),inset 0 1px 0 #fff}
+#moments-lightbox button:focus-visible{outline:2px solid #b9d9e7;outline-offset:4px}
+#moments-lightbox .lightbox-close{top:18px;right:20px;width:42px;height:42px;border-radius:50%;font-size:0}
+#moments-lightbox .lightbox-close:before,#moments-lightbox .lightbox-close:after{content:"";position:absolute;width:17px;height:1.7px;border-radius:2px;background:#526b78}
+#moments-lightbox .lightbox-close:before{transform:rotate(45deg)}#moments-lightbox .lightbox-close:after{transform:rotate(-45deg)}
+#moments-lightbox .lightbox-prev,#moments-lightbox .lightbox-next{top:50%;width:46px;height:62px;border-radius:15px;font-size:0;transform:translateY(-50%)}
+#moments-lightbox .lightbox-prev:hover{transform:translateY(-50%) translateX(-2px)}
+#moments-lightbox .lightbox-next:hover{transform:translateY(-50%) translateX(2px)}
+#moments-lightbox .lightbox-prev{left:18px}#moments-lightbox .lightbox-next{right:18px}
+#moments-lightbox .lightbox-prev:before,#moments-lightbox .lightbox-next:before{content:"";width:11px;height:11px;border-top:2px solid #526b78;border-right:2px solid #526b78;border-radius:1px}
+#moments-lightbox .lightbox-prev:before{transform:rotate(-135deg);margin-left:5px}
+#moments-lightbox .lightbox-next:before{transform:rotate(45deg);margin-right:5px}
+#moments-lightbox button:disabled{opacity:.45;cursor:default;box-shadow:none}
+#moments-lightbox .lightbox-counter{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.88);font:12px/1.4 sans-serif;letter-spacing:.16em}
+@media(max-width:600px){
+ #moments-lightbox{padding:54px 42px}
+ #moments-lightbox .lightbox-prev,#moments-lightbox .lightbox-next{width:36px;height:52px;border-radius:12px}
+ #moments-lightbox .lightbox-prev{left:7px}#moments-lightbox .lightbox-next{right:7px}
+ #moments-lightbox .lightbox-close{top:10px;right:10px;width:38px;height:38px}
+ #moments-lightbox .lightbox-counter{bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){#moments-lightbox{transition:none}}
+
+
+/* v18: subtle creator credit beneath the closing message */
+footer .footer-credit{display:block;margin-top:14px;font:8px/1.5 Arial,sans-serif;letter-spacing:.30em;color:#9aabb2;text-align:center;}
+@media(max-width:520px){footer .footer-credit{margin-top:12px;font-size:8px;letter-spacing:.26em;}}
+</style>
+</head>
+<body>
+
+<audio id="wedding-bgm" preload="auto" loop playsinline>
+  <source src="audio/bgm.mp3" type="audio/mpeg">
+</audio>
+<div id="bgm-controls" aria-label="배경음악 설정">
+  <button id="bgm-toggle" type="button" aria-pressed="true" aria-label="배경음악 켜기">
+    <span class="bgm-icon" aria-hidden="true">♫</span>
+    <span id="bgm-toggle-label">BGM 켜기</span>
+  </button>
+  <div id="bgm-volume-wrap">
+    <span id="bgm-volume-icon" aria-hidden="true">♪</span>
+    <input id="bgm-volume" type="range" min="0" max="100" value="15" step="1" aria-label="배경음악 볼륨">
+    <span id="bgm-volume-value">15%</span>
+  </div>
+</div>
+
+<section id="signature" aria-label="커플 이름 손글씨 애니메이션">
+  <div class="signature-inner">
+    <div class="signature-kicker">AND SO, OUR STORY CONTINUES</div>
+    <div class="signature-writing" aria-label="Bae PalSik and TTO RaHee">
+      <svg class="signature-svg" viewBox="0 0 700 332" role="img" aria-label="Bae PalSik and TTO RaHee handwritten">
+        <path class="write-stroke" d="M8 94 C13 66 18 34 25 7" transform="translate(51 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M24 8 C48 1 58 12 53 28 C50 39 38 45 20 47" transform="translate(51 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M20 47 C49 39 62 54 55 73 C50 91 28 96 8 94" transform="translate(51 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M48 45 C38 30 17 35 10 54 C2 76 16 91 32 82 C44 75 49 58 48 45" transform="translate(121 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M48 45 C43 64 40 83 51 88 C56 90 61 84 64 79" transform="translate(121 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M9 66 C20 62 43 57 48 47 C53 37 40 31 27 39 C10 49 4 70 14 83 C24 96 44 88 54 78" transform="translate(182 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M8 94 C14 65 20 35 26 7" transform="translate(271 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M25 8 C52 1 62 15 55 34 C49 50 31 52 19 49" transform="translate(271 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M48 45 C38 30 17 35 10 54 C2 76 16 91 32 82 C44 75 49 58 48 45" transform="translate(341 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M48 45 C43 64 40 83 51 88 C56 90 61 84 64 79" transform="translate(341 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M12 92 C20 62 28 28 37 7 C42 -2 51 4 48 16 C43 38 27 75 31 87 C34 96 45 91 53 81" transform="translate(402 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M52 19 C41 4 18 8 11 25 C2 45 30 47 43 57 C63 73 46 94 25 92 C13 91 6 84 4 78" transform="translate(463 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M20 45 C16 60 12 78 15 87 C18 94 27 88 32 81" transform="translate(533 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M26 22 L27 20" transform="translate(533 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M13 94 C20 63 28 30 36 7" transform="translate(594 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M17 68 C30 57 43 46 54 35" transform="translate(594 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M31 58 C36 72 43 85 55 91" transform="translate(594 0) scale(0.92 0.92)"/>
+        <path class="write-stroke" transform="translate(-16 0)" d="M365 112 C346 101 333 111 340 124 C347 137 372 137 370 151 C368 165 342 166 332 153 C323 141 342 124 365 112 C382 101 394 96 401 101" />
+        <path class="write-stroke" d="M8 20 C25 12 47 9 66 13" transform="translate(82 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M37 14 C30 42 22 72 15 96" transform="translate(82 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M8 20 C25 12 47 9 66 13" transform="translate(152 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M37 14 C30 42 22 72 15 96" transform="translate(152 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M47 46 C38 31 18 35 9 54 C0 74 11 91 29 88 C47 85 57 60 47 46 Z" transform="translate(213 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M8 94 C15 64 21 35 27 7" transform="translate(302 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M26 8 C52 1 62 16 55 34 C49 49 32 52 19 49" transform="translate(302 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M29 54 C38 69 48 84 61 94" transform="translate(302 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M48 45 C38 30 17 35 10 54 C2 76 16 91 32 82 C44 75 49 58 48 45" transform="translate(372 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M48 45 C43 64 40 83 51 88 C56 90 61 84 64 79" transform="translate(372 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M12 94 C19 64 25 34 32 7" transform="translate(433 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M58 7 C51 37 43 67 36 96" transform="translate(433 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M19 55 C31 51 45 49 51 51" transform="translate(433 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M9 66 C20 62 43 57 48 47 C53 37 40 31 27 39 C10 49 4 70 14 83 C24 96 44 88 54 78" transform="translate(503 174) scale(0.92 0.92)"/>
+        <path class="write-stroke" d="M9 66 C20 62 43 57 48 47 C53 37 40 31 27 39 C10 49 4 70 14 83 C24 96 44 88 54 78" transform="translate(564 174) scale(0.92 0.92)"/>
+        <circle class="pen-tip" id="penTip" r="4.2" cx="0" cy="0" />
+      </svg>
+    </div>
+    <div class="signature-line"></div>
+    <div class="signature-sub">FOREVER BEGINS HERE</div>
+    <button id="enter-invitation" type="button">입장하기</button>
+  </div>
+  <div class="light-wash" aria-hidden="true"></div>
+</section>
+<main id="main">
+  <div id="rose-petal-layer" aria-hidden="true"></div>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">WEDDING INVITATION</div>
+      <div class="hero-title-wrap">
+        <span class="hero-overline">A DAY TO REMEMBER</span>
+        <h1>배팔식 <em>&</em><br>또라희</h1>
+        <div class="hero-ornament"><span>✦</span></div>
+        <p class="hero-note">서로의 가장 특별한 순간,<br>그 시작을 함께합니다.</p>
+      </div>
+      <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
+    </div>
+    <div class="hero-photo"><img src="images/hero-main.webp" alt="신랑 신부 대표 웨딩 사진"></div>
+  </section>
+  <section class="section wedding-section">
+    <div class="section-mark">PLEASE JOIN OUR CELEBRATION</div>
+    <h2>THE WEDDING DAY</h2><div class="ornament-rule"><span>✦</span></div>
+    <div class="wedding-layout">
+    <div class="info-card">
+      <div class="info-label">DATE &amp; TIME</div>
+      <strong>2026년 12월 19일 토요일</strong>
+      <small>밤 10시 30분</small>
+      <div class="info-divider"><span>✦</span></div>
+      <div class="info-label">VENUE</div>
+      <strong>칠리아드 결혼식장</strong>
+    </div>
+  
+    <div class="countdown-panel">
+    <div class="section-mark">COUNTING DOWN TO OUR DAY</div>
+    <h2>THE COUNTDOWN</h2>
+    <div class="ornament-rule"><span>✦</span></div>
+    <div class="countdown-grid">
+      <div class="countdown-unit"><strong id="cd-days">00</strong><span>DAYS</span></div>
+      <div class="countdown-separator">:</div>
+      <div class="countdown-unit"><strong id="cd-hours">00</strong><span>HOURS</span></div>
+      <div class="countdown-separator">:</div>
+      <div class="countdown-unit"><strong id="cd-mins">00</strong><span>MINS</span></div>
+      <div class="countdown-separator">:</div>
+      <div class="countdown-unit"><strong id="cd-secs">00</strong><span>SECS</span></div>
+    </div>
+    <p class="countdown-message" id="countdown-message" aria-live="polite">결혼식까지 남은 시간을 계산하고 있습니다.</p>
+  </div>
+    </div>
+</section>
+<section class="section invitation-section">
+    <div class="invitation-frame">
+    <div class="section-mark">A NEW CHAPTER</div>
+    <h2>소중한 분들을 초대합니다</h2><div class="ornament-rule"><span>✦</span></div>
+    <p>서로 다른 길을 걸어온 두 사람이
+같은 길을 함께 걸어가려 합니다.
+
+저희의 새로운 시작을
+따뜻한 마음으로 축복해 주시면
+더없는 기쁨으로 간직하겠습니다.</p>
+      </div>
+  </section>
+  <section class="section gallery-section">
+    <div class="section-mark">THE MEMORIES WE MADE</div>
+    <h2>OUR MOMENTS</h2><div class="ornament-rule"><span>✦</span></div>
+    <div class="gallery">
+      <div class="tile wide"><img src="images/photo11.webp" alt="커플 포토"></div>
+      <div class="tile"><img src="images/photo03.webp" alt="커플 사진 모음"></div>
+      <div class="tile"><img src="images/photo04.webp" alt="포토부스 사진"></div>
+      <div class="tile"><img src="images/photo05.webp" alt="커플 사진 모음"></div>
+      <div class="tile"><img src="images/photo06.webp" alt="커플 사진 모음"></div>
+      <div class="tile"><img src="images/photo07.webp" alt="커플 사진"></div>
+      <div class="tile"><img src="images/photo08.webp" alt="커플 사진"></div>
+      <div class="tile"><img src="images/photo09.webp" alt="커플 사진"></div>
+      <div class="tile"><img src="images/photo10.webp" alt="커플 사진"></div>
+      <div class="tile wide"><img src="images/photo12.webp" alt="커플 사진"></div>
+      <div class="tile wide"><img src="images/photo13.webp" alt="커플 사진"></div>
+      <div class="tile"><img src="images/photo01.webp" alt="커플 사진"></div>
+      <div class="tile"><img src="images/photo02.webp" alt="커플 사진"></div>
+      <div class="tile wide"><img src="images/photo14.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile"><img src="images/photo15.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile"><img src="images/photo16.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile"><img src="images/photo17.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile wide"><img src="images/photo18.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile"><img src="images/photo19.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile"><img src="images/photo20.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile"><img src="images/photo21.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile wide"><img src="images/photo22.webp" alt="웨딩 갤러리 사진"></div>
+      <div class="tile"><img src="images/photo23.webp" alt="웨딩 갤러리 사진"></div>
+    </div>
+  </section>
+  <section class="section directions-section" id="directions">
+    <div class="directions-inner">
+      <div class="section-mark">YOUR WAY TO OUR WEDDING</div>
+      <h2>찾아오시는 길</h2>
+      <div class="ornament-rule"><span>✦</span></div>
+
+      <div class="directions-map-frame">
+        <img src="images/directions-map.webp" alt="칠리아드 결혼식장 진입로 안내 지도. 하트 표시가 식장 입구 위치입니다.">
+        <div class="map-caption"><span class="map-heart">♥</span> HEART PIN · WEDDING ENTRANCE</div>
+      </div>
+
+      <div class="directions-copy">
+        <div class="directions-kicker">CHILLIAD WEDDING HALL</div>
+        <h3>칠리아드 결혼식장 진입로 안내</h3>
+        <p class="directions-lead">지도 상의 하트(🤍) 핑 지점을 확인해 주세요.</p>
+        <p class="directions-description">
+          스카이돔 전용 진입로가 아닌, 스카이돔 진입로 아래쪽 울퉁불퉁한 산길 도로를 따라 올라오셔야 식장 입구로 바로 연결됩니다.
+        </p>
+        <div class="directions-notice">
+          <span class="notice-label">PLEASE NOTE</span>
+          <p><span class="notice-icon">!</span> 결혼식장 입구 앞에서 <strong>차량 보관하기</strong>를 꼭 해주셔야 합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  
+  <section class="section gift-section" id="congratulatory-gift">
+    <div class="gift-inner">
+      <div class="section-mark">CONGRATULATORY GIFT</div>
+      <h2>마음 전하실 곳</h2>
+      <div class="ornament-rule"><span>✦</span></div>
+      <p class="gift-message">참석이 어려우신 분들을 위해<br>축하의 마음을 전하실 수 있도록 안내드립니다.</p>
+
+      <div class="gift-account-card">
+        <div class="gift-card-top"><span>ACCOUNT INFORMATION</span><span class="gift-flower">✦</span></div>
+        <div class="gift-account-label">계좌번호 안내</div>
+        <div class="gift-account-number" id="gift-account-number">81470088</div>
+        <button class="gift-copy-button" id="gift-copy-button" type="button">
+          <span class="copy-icon" aria-hidden="true"></span>
+          <span id="gift-copy-label">계좌번호 복사</span>
+        </button>
+        <p class="gift-copy-feedback" id="gift-copy-feedback" aria-live="polite">버튼을 누르면 계좌번호가 복사됩니다.</p>
+      </div>
+      <div class="gift-footnote">YOUR WARM HEART IS DEEPLY APPRECIATED</div>
+    </div>
+  </section>
+
+
+  <section class="section thankyou-section" id="thank-you">
+    <div class="thankyou-inner">
+      <div class="section-mark">THANK YOU</div>
+      <h2>감사 인사</h2>
+      <div class="ornament-rule"><span>✦</span></div>
+      <figure class="thankyou-photo">
+        <img src="images/thank-you-main.webp" alt="배팔식과 또라희의 웨딩 세리머니와 함께한 소중한 사람들">
+        <figcaption>BAEPALSIK &amp; TTORAHI · WEDDING CEREMONY</figcaption>
+      </figure>
+      <div class="thankyou-message">
+        <span class="thankyou-divider">✦</span>
+        <p>바쁘신 와중에도 축복해 주시는 모든 분들께<br>진심으로 감사드립니다.<br>예쁘게 잘 살겠습니다.</p>
+        <p class="thankyou-sub thankyou-signature">BAE PALSIK <span>♥</span> TTO RAHEE</p>
+      </div>
+    </div>
+  </section>
+<footer>THANK YOU FOR CELEBRATING WITH US<span class="footer-credit">MADE BY NOIR</span></footer>
+</main>
+<script>
+const main=document.getElementById('main'),signature=document.getElementById('signature');
+let finished=false,signatureStarted=false;
+signature.classList.remove('dismissed');
+function animateHandwriting(){
+  const svg=document.querySelector('.signature-svg');
+  const paths=[...svg.querySelectorAll('.write-stroke')];
+  const tip=svg.querySelector('#penTip');
+  // 시작 전 모든 획을 완전히 숨기고, 실제 획이 끝난 뒤에만 완료 처리합니다.
+  paths.forEach(p=>{ p.style.opacity='0'; p.style.strokeDasharray='0'; p.style.strokeDashoffset='0'; });
+  const durationFor=len=>Math.max(170,Math.min(450,len*2.1));
+  const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+  const toSvgPoint=(path,point)=>{
+    const p=svg.createSVGPoint(); p.x=point.x; p.y=point.y;
+    return p.matrixTransform(path.getCTM());
+  };
+  const drawPath=(path,duration)=>new Promise(resolve=>{
+    const len=path.getTotalLength();
+    path.style.opacity='1';
+    path.style.strokeDasharray=String(len);
+    path.style.strokeDashoffset=String(len);
+    tip.classList.add('active');
+    const start=performance.now();
+    const frame=now=>{
+      const raw=Math.min(1,(now-start)/duration);
+      const eased=raw<.5?2*raw*raw:1-Math.pow(-2*raw+2,2)/2;
+      const distance=len*eased;
+      path.style.strokeDashoffset=String(len-distance);
+      const point=toSvgPoint(path,path.getPointAtLength(Math.min(len,Math.max(0,distance))));
+      tip.setAttribute('cx',point.x); tip.setAttribute('cy',point.y);
+      if(raw<1) requestAnimationFrame(frame);
+      else { path.style.strokeDashoffset='0'; path.style.opacity='1'; resolve(); }
+    };
+    requestAnimationFrame(frame);
+  });
+  return (async()=>{
+    for(const path of paths){
+      await drawPath(path,durationFor(path.getTotalLength()));
+      await wait(30);
+    }
+    tip.classList.remove('active');
+    signature.classList.add('completed');
+  })();
+}
+async function showSignature(){
+  if(finished||signatureStarted)return;
+  signatureStarted=true;
+  signature.classList.add('show');
+  // 손글씨 작성이 모두 끝나면 입장 버튼만 표시하고 대기합니다.
+  await animateHandwriting();
+}
+function enterInvitation(){
+  if(finished)return;
+  finished=true;
+  const enterButton=document.getElementById('enter-invitation');
+  if(enterButton)enterButton.disabled=true;
+  // 메인 페이드인이 시작되기 전에 필기 화면의 글자와 SVG를 즉시 숨깁니다.
+  signature.classList.add('handoff');
+  signature.setAttribute('aria-hidden','true');
+  main.classList.add('visible');
+  setTimeout(()=>{
+    signature.classList.remove('show','handoff','lighting');
+    signature.classList.add('dismissed');
+  },1400);
+}
+document.getElementById('enter-invitation').addEventListener('click',(event)=>{
+  event.preventDefault();
+  event.stopPropagation();
+  if(finished||!signature.classList.contains('completed'))return;
+  const button=document.getElementById('enter-invitation');
+  button.disabled=true;
+  button.textContent='입장 중';
+  // 실제 버튼 클릭 이벤트의 동기 구간에서 재생을 요청해 사용자 제스처를 보존합니다.
+  if(typeof window.startWeddingBgmFromEntry==='function')window.startWeddingBgmFromEntry();
+  signature.classList.add('lighting');
+  window.setTimeout(enterInvitation,1150);
+},{once:true});
+showSignature();
+
+
+// Create a restrained, continuous shower of sky-blue rose petals over the main invitation.
+(function initRosePetals(){
+  const layer=document.getElementById('rose-petal-layer');
+  if(!layer)return;
+  const count=17;
+  for(let i=0;i<count;i++){
+    const petal=document.createElement('span');
+    petal.className='rose-petal';
+    const size=5+Math.random()*4;
+    const duration=13+Math.random()*17;
+    petal.style.setProperty('--left',(Math.random()*100).toFixed(2)+'vw');
+    petal.style.setProperty('--size',size.toFixed(1)+'px');
+    petal.style.setProperty('--duration',duration.toFixed(1)+'s');
+    petal.style.setProperty('--delay',(-Math.random()*duration).toFixed(1)+'s');
+    petal.style.setProperty('--sway',(-35+Math.random()*70).toFixed(1)+'px');
+    petal.style.setProperty('--drift',(-75+Math.random()*150).toFixed(1)+'px');
+    petal.style.setProperty('--alpha',(0.55+Math.random()*0.38).toFixed(2));
+    layer.appendChild(petal);
+  }
+})();
+
+// Live countdown to 2026-12-19 22:30 (Korea Standard Time, UTC+9)
+(function initWeddingCountdown(){
+  const weddingTime = new Date('2026-12-19T22:30:00+09:00').getTime();
+  const dayEl=document.getElementById('cd-days');
+  const hourEl=document.getElementById('cd-hours');
+  const minEl=document.getElementById('cd-mins');
+  const secEl=document.getElementById('cd-secs');
+  const messageEl=document.getElementById('countdown-message');
+  if(!dayEl||!hourEl||!minEl||!secEl||!messageEl)return;
+  const pad=value=>String(value).padStart(2,'0');
+  function updateCountdown(){
+    const remaining=Math.max(0,weddingTime-Date.now());
+    const totalSeconds=Math.floor(remaining/1000);
+    const days=Math.floor(totalSeconds/86400);
+    const hours=Math.floor((totalSeconds%86400)/3600);
+    const minutes=Math.floor((totalSeconds%3600)/60);
+    const seconds=totalSeconds%60;
+    dayEl.textContent=pad(days);
+    hourEl.textContent=pad(hours);
+    minEl.textContent=pad(minutes);
+    secEl.textContent=pad(seconds);
+    if(remaining<=0){
+      messageEl.textContent='오늘, 저희의 새로운 이야기가 시작됩니다.';
+    }else if(days>0){
+      messageEl.textContent=`결혼식까지 ${days}일 남았습니다.`;
+    }else if(hours>0){
+      messageEl.textContent=`결혼식까지 ${hours}시간 남았습니다.`;
+    }else if(minutes>0){
+      messageEl.textContent=`결혼식까지 ${minutes}분 남았습니다.`;
+    }else{
+      messageEl.textContent=`결혼식까지 ${seconds}초 남았습니다.`;
+    }
+  }
+  updateCountdown();
+  setInterval(updateCountdown,1000);
+})();
+
+
+// Copy the displayed congratulatory account number.
+(function initGiftAccountCopy(){
+  const button=document.getElementById('gift-copy-button');
+  const number=document.getElementById('gift-account-number');
+  const label=document.getElementById('gift-copy-label');
+  const feedback=document.getElementById('gift-copy-feedback');
+  if(!button||!number||!label||!feedback)return;
+  button.addEventListener('click',async()=>{
+    const value=number.textContent.trim();
+    try{
+      if(navigator.clipboard && window.isSecureContext){
+        await navigator.clipboard.writeText(value);
+      }else{
+        const temporary=document.createElement('textarea');
+        temporary.value=value;
+        temporary.setAttribute('readonly','');
+        temporary.style.position='fixed';
+        temporary.style.opacity='0';
+        document.body.appendChild(temporary);
+        temporary.select();
+        const copied=document.execCommand('copy');
+        temporary.remove();
+        if(!copied)throw new Error('copy failed');
+      }
+      label.textContent='복사 완료';
+      feedback.textContent='계좌번호가 클립보드에 복사되었습니다.';
+      button.classList.add('copied');
+    }catch(error){
+      label.textContent='복사에 실패했습니다';
+      feedback.textContent='계좌번호를 길게 눌러 직접 복사해 주세요.';
+    }
+    window.setTimeout(()=>{
+      label.textContent='계좌번호 복사';
+      button.classList.remove('copied');
+    },2200);
+  });
+})();
+
+</script>
+<script>
+
+// Wedding BGM: playback is intentionally started by the intro entry button.
+(function initWeddingBgm(){
+  const audio=document.getElementById('wedding-bgm');
+  const panel=document.getElementById('bgm-controls');
+  const toggle=document.getElementById('bgm-toggle');
+  const toggleLabel=document.getElementById('bgm-toggle-label');
+  const volume=document.getElementById('bgm-volume');
+  const volumeValue=document.getElementById('bgm-volume-value');
+  if(!audio||!panel||!toggle||!toggleLabel||!volume||!volumeValue)return;
+
+  let enabled=true;
+  let userStarted=false;
+  let autoplayRejected=false;
+  const initialVolume=0.15;
+  audio.volume=initialVolume;
+  volume.value='15';
+  volumeValue.textContent='15%';
+  audio.muted=false;
+
+  function syncButton(){
+    const playing=enabled&&!audio.paused&&!audio.muted;
+    toggle.setAttribute('aria-pressed',String(enabled));
+    toggle.setAttribute('aria-label',enabled?'배경음악 끄기':'배경음악 켜기');
+    toggleLabel.textContent=playing?'BGM 재생 중':(enabled?(autoplayRejected?'재생을 다시 눌러 주세요':'BGM 재생'):'BGM 꺼짐');
+    toggle.querySelector('.bgm-icon').textContent=playing?'♫':(enabled?'▶':'♪');
+  }
+
+  async function startMusic(fromGesture=false){
+    if(!enabled)return false;
+    audio.muted=false;
+    audio.volume=Number(volume.value)/100;
+    try{
+      await audio.play();
+      userStarted=userStarted||fromGesture;
+      autoplayRejected=false;
+      syncButton();
+      return true;
+    }catch(error){
+      autoplayRejected=true;
+      syncButton();
+      return false;
+    }
+  }
+
+  // 인트로의 '입장하기' 버튼 클릭에서만 음악 재생을 시작합니다.
+  window.startWeddingBgmFromEntry=()=>{
+    enabled=true;
+    startMusic(true);
+  };
+
+  toggle.addEventListener('click',async()=>{
+    if(enabled&&!audio.paused&&!audio.muted){
+      enabled=false;
+      audio.pause();
+    }else{
+      enabled=true;
+      await startMusic(true);
+    }
+    syncButton();
+  });
+
+  volume.addEventListener('input',()=>{
+    const value=Number(volume.value);
+    audio.volume=value/100;
+    volumeValue.textContent=value+'%';
+  });
+  audio.addEventListener('play',syncButton);
+  audio.addEventListener('pause',syncButton);
+  audio.addEventListener('error',()=>{
+    autoplayRejected=true;
+    toggleLabel.textContent='음악 파일을 확인해 주세요';
+  });
+
+  // Keep the controls hidden during the handwritten intro, then show them on main.
+  window.setTimeout(()=>panel.classList.add('visible'),1450);
+  syncButton();
+})();
+
+</script>
+
+<div id="moments-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="OUR MOMENTS 사진 크게 보기">
+  <button class="lightbox-close" type="button" aria-label="사진 닫기">×</button>
+  <button class="lightbox-prev" type="button" aria-label="이전 사진"></button>
+  <div class="lightbox-image-wrap"><img alt="OUR MOMENTS 사진" draggable="false"></div>
+  <button class="lightbox-next" type="button" aria-label="다음 사진"></button>
+  <div class="lightbox-counter" aria-live="polite"></div>
+</div>
+<script>
+// OUR MOMENTS 전용 사진 뷰어: 이벤트 위임 방식으로 모든 갤러리 사진의 클릭을 안정적으로 처리합니다.
+(function initMomentsLightbox(){
+  const gallery=document.querySelector('.gallery-section .gallery');
+  const modal=document.getElementById('moments-lightbox');
+  if(!gallery||!modal)return;
+  const viewer=modal.querySelector('.lightbox-image-wrap img');
+  const counter=modal.querySelector('.lightbox-counter');
+  const closeButton=modal.querySelector('.lightbox-close');
+  const previousButton=modal.querySelector('.lightbox-prev');
+  const nextButton=modal.querySelector('.lightbox-next');
+  let images=[],current=0,previousFocus=null,touchStartX=0,touchStartY=0;
+  const refreshImages=()=>{images=Array.from(gallery.querySelectorAll('.tile img'));};
+  function show(index){
+    refreshImages();
+    if(!images.length)return;
+    current=(index+images.length)%images.length;
+    const source=images[current];
+    viewer.src=source.getAttribute('src')||source.currentSrc||source.src;
+    viewer.alt=source.alt||'OUR MOMENTS 사진 '+(current+1);
+    counter.textContent=(current+1)+' / '+images.length;
+    previousButton.disabled=images.length<2;nextButton.disabled=images.length<2;
+  }
+  function open(index){
+    previousFocus=document.activeElement;
+    show(index);
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.classList.add('lightbox-active');
+    document.body.style.overflow='hidden';
+    closeButton.focus({preventScroll:true});
+  }
+  function close(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.classList.remove('lightbox-active');
+    document.body.style.overflow='';
+    viewer.removeAttribute('src');
+    if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus({preventScroll:true});
+  }
+  // Capture 단계 이벤트 위임: 이미지 자체/상위 카드의 다른 핸들러에 방해받지 않도록 처리
+  gallery.addEventListener('click',event=>{
+    const image=event.target.closest('.tile img');
+    if(!image||!gallery.contains(image))return;
+    event.preventDefault();event.stopPropagation();
+    refreshImages();open(images.indexOf(image));
+  },true);
+  gallery.querySelectorAll('.tile img').forEach(img=>{
+    img.style.cursor='zoom-in';
+    img.setAttribute('tabindex','0');
+    img.setAttribute('role','button');
+    img.setAttribute('aria-label','사진 크게 보기');
+  });
+  gallery.addEventListener('keydown',event=>{
+    const image=event.target.closest('.tile img');
+    if(image&&(event.key==='Enter'||event.key===' ')){
+      event.preventDefault();refreshImages();open(images.indexOf(image));
+    }
+  });
+  closeButton.addEventListener('click',close);
+  previousButton.addEventListener('click',()=>show(current-1));
+  nextButton.addEventListener('click',()=>show(current+1));
+  modal.addEventListener('click',event=>{if(event.target===modal)close()});
+  document.addEventListener('keydown',event=>{
+    if(!modal.classList.contains('open'))return;
+    if(event.key==='Escape'){event.preventDefault();close()}
+    else if(event.key==='ArrowLeft'){event.preventDefault();show(current-1)}
+    else if(event.key==='ArrowRight'){event.preventDefault();show(current+1)}
+  });
+  modal.addEventListener('touchstart',event=>{
+    if(!modal.classList.contains('open')||!event.changedTouches.length)return;
+    touchStartX=event.changedTouches[0].clientX;touchStartY=event.changedTouches[0].clientY;
+  },{passive:true});
+  modal.addEventListener('touchend',event=>{
+    if(!modal.classList.contains('open')||!event.changedTouches.length)return;
+    const dx=event.changedTouches[0].clientX-touchStartX;
+    const dy=event.changedTouches[0].clientY-touchStartY;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.15)show(current+(dx<0?1:-1));
+  },{passive:true});
+})();
+</script>
+
+</body></html>
