@@ -86,7 +86,7 @@ to{opacity:.95}}
   .signature-kicker{font-size:8px;letter-spacing:.2em}
 }
 @media(prefers-reduced-motion:reduce){
-  /* 손글씨 연출은 사용자의 모션 설정과 관계없이 순차 재생합니다. */
+
 }
 #main{position:relative;z-index:16;opacity:0;pointer-events:none;transition:opacity 1.35s ease;background:var(--paper);color:var(--ink);min-height:100vh}
 #main.visible{opacity:1;pointer-events:auto}
@@ -114,7 +114,7 @@ h1 em{font-style:normal;color:#8baec4;padding:0 5px}
 footer{text-align:center;padding:44px 20px 62px;background:#e9eef0;color:#748895;font:9px Arial,sans-serif;letter-spacing:.24em}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
 
-/* v15: full-screen centered handwriting overlay and deterministic dismissal */
+
 #signature{
   position:fixed!important; inset:0!important; width:100vw!important; height:100vh!important;
   min-height:100svh; display:flex!important; align-items:center!important; justify-content:center!important;
@@ -137,7 +137,6 @@ footer{text-align:center;padding:44px 20px 62px;background:#e9eef0;color:#748895
 
 
 
-/* v18: refined section boundaries and invitation details */
 .section{position:relative;max-width:760px;padding:94px 24px 100px}
 .section-mark{font:8px Arial,sans-serif;letter-spacing:.32em;color:#8ca6b5;margin-bottom:17px}
 .section h2{font-size:18px;letter-spacing:.22em;margin-bottom:22px;color:#26333b}
@@ -167,7 +166,6 @@ footer{border-top:1px solid #d5e0e4}
 }
 
 
-/* v20: make section transitions intentional and consistent */
 :root{--section-line:#d8e1e4;--section-ink:#34434b}
 #main{background:#f5f3ef}
 .hero{background:linear-gradient(180deg,#eef2f3 0%,#f5f3ef 100%);padding-bottom:76px}
@@ -208,7 +206,7 @@ footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
 }
 
 
-/* v21: elegant live wedding countdown */
+
 .countdown-section{
   width:100%;padding:76px 20px 82px;text-align:center;position:relative;
   background:linear-gradient(180deg,#f5f3ef 0%,#f0f3f3 100%);
@@ -240,7 +238,6 @@ footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
 }
 
 
-/* v22: unify wedding details and countdown into one composed section */
 .wedding-section{
   --section-bg:#edf2f3;
   background:linear-gradient(180deg,#edf2f3 0%,#f1f4f3 100%)!important;
@@ -284,7 +281,7 @@ footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
 .countdown-panel .countdown-message{margin:22px auto 0!important}
 
 
-/* v23: countdown as its own large, clearly defined feature panel */
+
 .wedding-section{
   background:linear-gradient(180deg,#f3f5f4 0%,#f5f3ef 100%)!important;
   padding:78px 22px 90px!important;
@@ -365,7 +362,7 @@ footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
 }
 
 
-/* v24: framed, romantic invitation message section */
+
 .invitation-section{
   --section-bg:#f5f3ef;
   width:100%;max-width:none!important;
@@ -415,7 +412,7 @@ footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
 }
 
 
-/* v25: repair invitation frame stacking and make the decoration fully visible */
+
 .invitation-section{
   position:relative!important;
   isolation:isolate!important;
@@ -462,7 +459,7 @@ footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
 }
 
 
-/* v26: real HTML frame (not pseudo-element) for reliable four-sided border */
+
 .invitation-section{
   width:100%!important;max-width:none!important;
   padding:82px 22px 88px!important;
@@ -498,12 +495,12 @@ footer{background:#eaf0f2;border-top:1px solid #d8e1e4;padding:40px 20px 54px}
 }
 
 
-/* v28 — structural redesign: editorial hero + aligned event cards + quiet gallery */
+
 :root{--paper:#f7f6f2;--ink:#34434b;--muted:#7b8b91;--line:#d6e0e3;--mist:#e8f0f2;--accent:#8ba9b5}
 html,body{margin:0;background:var(--paper)!important;color:var(--ink)!important}
 #main{background:var(--paper)!important;color:var(--ink)!important}
 
-/* HERO: image and typography are deliberately separated into two columns */
+
 .hero{
   width:100%;min-height: min(820px,100svh)!important;
   display:grid!important;grid-template-columns:minmax(320px,.82fr) minmax(480px,1.18fr)!important;
@@ -534,7 +531,7 @@ html,body{margin:0;background:var(--paper)!important;color:var(--ink)!important}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 48%}
 .hero-photo:after{inset:0!important;border:1px solid rgba(255,255,255,.8)!important}
 
-/* EVENT: a single section heading followed by two genuinely aligned cards */
+
 .wedding-section{
   width:100%!important;max-width:none!important;margin:0!important;
   padding:86px 28px 94px!important;background:#f8f7f3!important;
@@ -598,7 +595,7 @@ html,body{margin:0;background:var(--paper)!important;color:var(--ink)!important}
 .invitation-section h2{font-size:22px!important;color:#34434b!important}
 .invitation-section p{font-size:14px!important;line-height:2.5!important;color:#718187!important}
 
-/* GALLERY: consistent tiles, controlled widths and whitespace */
+
 .gallery-section{
   width:100%!important;max-width:none!important;margin:0!important;
   padding:86px 28px 94px!important;background:#f7f6f2!important;
@@ -619,7 +616,7 @@ html,body{margin:0;background:var(--paper)!important;color:var(--ink)!important}
 .gallery .tile:hover img{transform:scale(1.025)}
 footer{padding:42px 20px 52px!important;background:#e6edef!important;border-top:1px solid #d6e0e3!important;color:#81949b!important}
 
-/* Tablet and phone layouts are intentionally stacked, not squeezed */
+
 @media(max-width:900px){
  .hero{grid-template-columns:1fr!important;gap:28px!important;min-height:0!important;padding:62px 7vw 74px!important}
  .hero-copy{min-height:300px;padding:0}
@@ -662,7 +659,6 @@ footer{padding:42px 20px 52px!important;background:#e6edef!important;border-top:
 }
 
 
-/* Directions section — map-led, calm editorial layout */
 .directions-section{
   width:100%!important;max-width:none!important;margin:0!important;
   padding:clamp(64px,8vw,104px) 24px clamp(70px,9vw,112px)!important;
@@ -712,7 +708,6 @@ footer{padding:42px 20px 52px!important;background:#e6edef!important;border-top:
 }
 
 
-/* Congratulatory gift — quiet, centered account card */
 .gift-section{
   width:100%!important;max-width:none!important;margin:0!important;
   padding:clamp(66px,8vw,100px) 24px clamp(72px,9vw,108px)!important;
@@ -766,7 +761,6 @@ footer{padding:42px 20px 52px!important;background:#e6edef!important;border-top:
 }
 
 
-/* Closing thank-you section */
 .thankyou-section{
   width:100%!important;max-width:none!important;margin:0!important;
   padding:clamp(66px,8vw,100px) 24px clamp(62px,8vw,90px)!important;
@@ -1113,9 +1107,9 @@ footer .footer-credit{display:block;margin-top:14px;font:8px/1.5 Arial,sans-seri
       <div class="directions-copy">
         <div class="directions-kicker">CHILLIAD WEDDING HALL</div>
         <h3>칠리아드 결혼식장 진입로 안내</h3>
-        <p class="directions-lead">지도 상의 하트(🤍) 핑 지점을 확인해 주세요.</p>
+        <p class="directions-lead">지도 상의 하트모양 아이콘을 확인해 주세요.</p>
         <p class="directions-description">
-          스카이돔 전용 진입로가 아닌, 스카이돔 진입로 아래쪽 울퉁불퉁한 산길 도로를 따라 올라오셔야 식장 입구로 바로 연결됩니다.
+          스카이돔 진입로 아래쪽 산길 도로를 따라 올라오셔야 식장 입구로 바로 연결됩니다. 칠리아드 산으로 올라가시면 안됩니다.
         </p>
         <div class="directions-notice">
           <span class="notice-label">PLEASE NOTE</span>
@@ -1175,7 +1169,6 @@ function animateHandwriting(){
   const svg=document.querySelector('.signature-svg');
   const paths=[...svg.querySelectorAll('.write-stroke')];
   const tip=svg.querySelector('#penTip');
-  // 시작 전 모든 획을 완전히 숨기고, 실제 획이 끝난 뒤에만 완료 처리합니다.
   paths.forEach(p=>{ p.style.opacity='0'; p.style.strokeDasharray='0'; p.style.strokeDashoffset='0'; });
   const durationFor=len=>Math.max(170,Math.min(450,len*2.1));
   const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
@@ -1215,7 +1208,6 @@ async function showSignature(){
   if(finished||signatureStarted)return;
   signatureStarted=true;
   signature.classList.add('show');
-  // 손글씨 작성이 모두 끝나면 입장 버튼만 표시하고 대기합니다.
   await animateHandwriting();
 }
 function enterInvitation(){
@@ -1223,7 +1215,6 @@ function enterInvitation(){
   finished=true;
   const enterButton=document.getElementById('enter-invitation');
   if(enterButton)enterButton.disabled=true;
-  // 메인 페이드인이 시작되기 전에 필기 화면의 글자와 SVG를 즉시 숨깁니다.
   signature.classList.add('handoff');
   signature.setAttribute('aria-hidden','true');
   main.classList.add('visible');
@@ -1239,7 +1230,6 @@ document.getElementById('enter-invitation').addEventListener('click',(event)=>{
   const button=document.getElementById('enter-invitation');
   button.disabled=true;
   button.textContent='입장 중';
-  // 실제 버튼 클릭 이벤트의 동기 구간에서 재생을 요청해 사용자 제스처를 보존합니다.
   if(typeof window.startWeddingBgmFromEntry==='function')window.startWeddingBgmFromEntry();
   signature.classList.add('lighting');
   window.setTimeout(enterInvitation,1150);
@@ -1391,7 +1381,7 @@ showSignature();
     }
   }
 
-  // 인트로의 '입장하기' 버튼 클릭에서만 음악 재생을 시작합니다.
+
   window.startWeddingBgmFromEntry=()=>{
     enabled=true;
     startMusic(true);
@@ -1420,7 +1410,7 @@ showSignature();
     toggleLabel.textContent='음악 파일을 확인해 주세요';
   });
 
-  // Keep the controls hidden during the handwritten intro, then show them on main.
+  
   window.setTimeout(()=>panel.classList.add('visible'),1450);
   syncButton();
 })();
@@ -1435,7 +1425,7 @@ showSignature();
   <div class="lightbox-counter" aria-live="polite"></div>
 </div>
 <script>
-// OUR MOMENTS 전용 사진 뷰어: 이벤트 위임 방식으로 모든 갤러리 사진의 클릭을 안정적으로 처리합니다.
+
 (function initMomentsLightbox(){
   const gallery=document.querySelector('.gallery-section .gallery');
   const modal=document.getElementById('moments-lightbox');
@@ -1474,7 +1464,7 @@ showSignature();
     viewer.removeAttribute('src');
     if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus({preventScroll:true});
   }
-  // Capture 단계 이벤트 위임: 이미지 자체/상위 카드의 다른 핸들러에 방해받지 않도록 처리
+
   gallery.addEventListener('click',event=>{
     const image=event.target.closest('.tile img');
     if(!image||!gallery.contains(image))return;
